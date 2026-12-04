@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">AptiAI Trainer</string>
+    <string name="tagline">Train smarter. Score higher.</string>
+
+    <string name="continue_text">Continue</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="or_continue_with">or continue with</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+
+    <string name="practice">Practice</string>
+    <string name="mock_interview">AI Interview</string>
+    <string name="mock_test_results">Mock Test Results</string>
+    <string name="analytics">Analytics</string>
+    <string name="profile">Profile</string>
+    <string name="formula_concept_vault">Student Vault</string>
+    <string name="search_hint">Search formulas or topics...</string>
+    <string name="category_quant">Quantitative Aptitude</string>
+    <string name="category_logical">Logical Reasoning</string>
+    <string name="category_verbal">Verbal Ability</string>
+    <string name="label_concepts">Concepts</string>
+    <string name="label_formulas">Formulas</string>
+    <string name="label_examples">Solved Examples</string>
+    <string name="label_shortcuts">Shortcuts &amp; Tricks</string>
+    <string name="back">Back</string>
+    <string name="doubt_solver">Doubt Solver</string>
+    <string name="concept_explainer">Concept Explainer</string>
+    <string name="formula_master">Formula Master</string>
+
+    <string name="ai_hint">AI Hint</string>
+    <string name="start_interview">Start Interview</string>
+    <string name="stop">Stop</string>
+    <string name="show_password">Show Password</string>
+    <string name="hide_password">Hide Password</string>
+
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Login to continue your learning journey.</string>
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Sign up to start your placement preparation.</string>
+    <string name="dont_have_account_signup">Don’t have an account? Sign Up</string>
+    <string name="already_have_account_login">Already have an account? Log In</string>
+    <string name="enter_full_name">Please enter your full name</string>
+    <string name="enter_email">Please enter your email</string>
+    <string name="enter_valid_email">Please enter a valid email address</string>
+    <string name="enter_password">Please enter your password</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="password_must_contain_letter">Password must contain at least one letter</string>
+    <string name="password_must_contain_number">Password must contain at least one number</string>
+    <string name="passwords_dont_match">Passwords do not match</string>
+    <string name="authentication_failed">Authentication Failed.</string>
+
+    <!-- IMPORTANT: Replace with your actual Web Client ID from Firebase Console (Authentication > Sign-in method > Google) -->
+    <string name="default_web_client_id">1009475715728-2tl2hfdtgk068p59keogftvfvuikj0lc.apps.googleusercontent.com</string>
+</resources>

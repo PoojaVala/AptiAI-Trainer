@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_mock_test"
+        android:icon="@drawable/ic_logo"
+        android:title="Mock Test" />
+    <item
+        android:id="@+id/nav_practice"
+        android:icon="@drawable/ic_nav_practice"
+        android:title="Practice" />
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_nav_analytics"
+        android:title="@string/analytics" />
+    <item
+        android:id="@+id/nav_ai_response"
+        android:icon="@drawable/ic_nav_practice"
+        android:title="@string/formula_concept_vault" />
+</menu>

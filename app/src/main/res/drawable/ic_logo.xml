@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- White Circle Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,8C94.9,8 120,33.1 120,64C120,94.9 94.9,120 64,120C33.1,120 8,94.9 8,64C8,33.1 33.1,8 64,8Z" />
+
+    <!-- Brain / Intelligence Icon (Top Center) -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M64,30C58.5,30 54,34.5 54,40C54,41.2 54.2,42.4 54.6,43.5C51.8,45 50,48.3 50,52C50,57.5 54.5,62 60,62H68C73.5,62 78,57.5 78,52C78,48.3 76.2,45 73.4,43.5C73.8,42.4 74,41.2 74,40C74,34.5 69.5,30 64,30ZM60,40C60,37.8 61.8,36 64,36C66.2,36 68,37.8 68,40C68,42.2 66.2,44 64,44C61.8,44 60,42.2 60,40Z" />
+
+    <!-- Modern "A" for Aptitude / AI (Centered) -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M44,85L60,49C60.7,47.5 63.3,47.5 64,49L80,85C80.7,86.6 79.6,88.4 77.9,88.4H74.2C73.3,88.4 72.4,87.9 72.1,87.1L68.6,79.4H55.4L51.9,87.1C51.6,87.9 50.7,88.4 49.8,88.4H46.1C44.4,88.4 43.3,86.6 44,85ZM58.4,71.8H65.6L62,63.5L58.4,71.8Z" />
+
+</vector>

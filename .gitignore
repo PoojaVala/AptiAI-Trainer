@@ -1,0 +1,27 @@
+*.iml
+.gradle
+.idea/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+build/
+*/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Private signing files
+*.jks
+*.keystore
+
+# Firebase configuration
+google-services.json
+
+# Private API configuration
+secrets.properties
